@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE MISHAP | Knowing the Unknown</title>
+    <style>
+        :root {
+            --matrix-green: #00FF41;
+            --neon-pink: #FF00FF;
+            --deep-slate: #0a0a0a;
+            --glitch-red: #ff3131;
+            --gold: #ffd700;
+        }
+
+        body {
+            background-color: var(--deep-slate);
+            color: var(--matrix-green);
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Scanline Overlay */
+        .crt-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+                        linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+            z-index: 999;
+        }
+
+        header {
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px double var(--matrix-green);
+            background: #000;
+        }
+
+        .glitch-title {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+            position: relative;
+            color: #fff;
+            text-shadow: 2px 2px var(--glitch-red), -2px -2px var(--matrix-green);
+        }
+
+        .subtitle {
+            color: var(--neon-pink);
+            font-weight: bold;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Image Display Section */
+        .image-centerpiece {
+            border: 5px solid #333;
+            background: #111;
+            padding: 10px;
+            box-shadow: 0 0 30px rgba(0, 255, 65, 0.2);
+            margin-bottom: 50px;
+        }
+
+        .image-centerpiece img {
+            width: 100%;
+            display: block;
+            filter: grayscale(20%) contrast(1.1);
+        }
+
+        .caption {
+            text-align: center;
+            font-style: italic;
+            padding: 15px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Narrative Sections */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; }
+        }
+
+        .info-box {
+            background: rgba(0, 255, 65, 0.03);
+            border: 1px solid var(--matrix-green);
+            padding: 25px;
+            position: relative;
+        }
+
+        .info-box h2 {
+            margin-top: 0;
+            color: #fff;
+            border-bottom: 1px solid var(--neon-pink);
+            padding-bottom: 10px;
+        }
+
+        /* The Data Table */
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #000;
+            font-size: 0.85rem;
+        }
+
+        th {
+            background: var(--matrix-green);
+            color: #000;
+            padding: 15px;
+            text-align: left;
+        }
+
+        td {
+            border: 1px solid #333;
+            padding: 15px;
+            vertical-align: top;
+        }
+
+        tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        /* Broadcast Ticker */
+        .ticker-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #000;
+            border-top: 2px solid var(--glitch-red);
+            padding: 10px 0;
+            z-index: 1000;
+        }
+
+        .ticker-text {
+            display: inline-block;
+            white-space: nowrap;
+            padding-left: 100%;
+            animation: moveTicker 25s linear infinite;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .ticker-text span {
+            color: var(--glitch-red);
+            margin-right: 15px;
+        }
+
+        @keyframes moveTicker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .status-tag {
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="crt-overlay"></div>
+
+<header>
+    <h1 class="glitch-title">THE MISHAP: 2015-2018</h1>
+    <div class="subtitle">BRITISH COLUMBIA // PARLIAMENT HILL // BACKPAGE VOID</div>
+</header>
+
+<div class="container">
+    
+    <section class="image-centerpiece">
+        <img src="YOUR_IMAGE_LINK_HERE" alt="Algorithm Generated Reflection of Power">
+        <div class="caption">
+            Fig 1.1: A Satirical Reflection of Institutional Greed in South Park Style Aesthetics.
+        </div>
+    </section>
+
+    <div class="content-grid">
+        <div class="info-box">
+            <h2>THE POWER REFLECTION</h2>
+            <p>The "Nasty Reflection of Power" centers on the distortion of priorities. While the <strong>Asian Superintendent</strong> and the <strong>Former Prime Minister</strong> are depicted throwing paper money, the reality of the 2015 era in BC was one of tightening control. The "Honest Creation" of public safety was traded for a "Massive Mishap" in legislative oversight.</p>
+        </div>
+        <div class="info-box">
+            <h2>THE BAYSHORE FACTOR</h2>
+            <p>The transition into the Backpage shutdown years left a vacuum in the Lower Mainland. From Burnaby to North Vancouver, the "Bayside" communities saw a displacement of safety protocols. The "Objective Status" of governance was lost in the flicker of toonies and loonies, leaving a "Ghost in the Machine" where no worker overview or worker protection used to be.</p>
+        </div>
+    </div>
+
+    <section class="table-wrap">
+        <h2 style="color: var(--neon-pink);">DECODED TELEMETRY LOGS</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>PHASE</th>
+                    <th>CONTEXT</th>
+                    <th>THE MISHAP DATA</th>
+                    <th>STATUS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>PHASE I (2015)</strong></td>
+                    <td>Parliament Hill Oversight</td>
+                    <td>Misplaced objective status regarding "Global Entry" protocols. High-level meetings overshadowed community safety.</td>
+                    <td class="status-tag">MISALIGNED</td>
+                </tr>
+                <tr>
+                    <td><strong>PHASE II (2017)</strong></td>
+                    <td>The Backpage Fracture</td>
+                    <td>Adult classifieds shutdown. The removal of digital screening created immediate danger in the BC region.</td>
+                    <td class="status-tag">SAFETY VOID</td>
+                </tr>
+                <tr>
+                    <td><strong>PHASE III (2018)</strong></td>
+                    <td>Domain Seizure</td>
+                    <td>FBI seizure of assets. The "Paper Money" toss concludes as the digital infrastructure is completely dismantled.</td>
+                    <td class="status-tag">TOTAL SHUTDOWN</td>
+                </tr>
+                <tr>
+                    <td><strong>RECOVERY</strong></td>
+                    <td>Cortexical Clarity</td>
+                    <td>Ongoing efforts to rebuild "Honest Creation" through tech-driven community solutions and software development.</td>
+                    <td class="status-tag">PROCESSING...</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section style="margin-top: 50px; text-align: center; border-top: 1px solid #333; padding-top: 30px;">
+        <h3>SYSTEM COMMANDS</h3>
+        <p><code>RUN phys_eval_sol.exe</code> | <code>INIT cerebro_clock</code> | <code>TARGET: TORONTO_2026</code></p>
+    </section>
+
+</div>
+
+<footer class="ticker-bar">
+    <div class="ticker-text">
+        <span>LIVE</span> OBJECTIVE STATUS: UNKNOWN /// BACKPAGE SHUTDOWN YEARS: 2015-2018 /// BAYSHORE LADIES IN PARLIAMENT HILL /// MASSIVE MISHAP IN BROADCASTING /// BURNABY / PORT MOODY / NORTH VANCOUVER NODES ACTIVE /// KNOWING THE UNKNOWN...
+    </div>
+</footer>
+
+<script>
+    // Glitch sound or visual flicker simulation
+    document.addEventListener('keydown', function(e) {
+        if(e.key === 'g') {
+            document.body.style.filter = 'invert(1)';
+            setTimeout(() => document.body.style.filter = 'none', 100);
+        }
+    });
+
+    console.log("Cortexical Clarity v3.0 Initialized...");
+    console.log("Location: Vancouver Lower Mainland Node");
+</script>
+
+</body>
+</html>
